@@ -1,0 +1,6 @@
+@LibraryManagementSystemDotNetApi_HostAddress = http://localhost:5051
+
+GET {{LibraryManagementSystemDotNetApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
